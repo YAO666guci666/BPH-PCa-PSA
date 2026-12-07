@@ -1,6 +1,6 @@
-# Cross-Trait Genetic Analysis of Prostate Traits
+# Integrating genetic regulation and single-cell expression with GWAS prioritizes effector genes and cell types underlying PSA elevation in benign prostatic hyperplasia and prostate cancer
 
-This repository accompanies the manuscript *Integrating genetic regulation and single-cell expression with GWAS prioritizes effector genes and cell types underlying PSA elevation in benign prostatic hyperplasia and prostate cancer*.
+This repository contains the analysis code accompanying the manuscript.
 
 ## 1. Repository scope
 
