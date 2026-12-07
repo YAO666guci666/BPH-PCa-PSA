@@ -23,7 +23,7 @@
 7. Table 1 is built directly from eCAVIAR/fastENLOC results and does not use TwoSampleMR, MRPRESSO, the two MR RDS files, or MR supplementary tables.
 8. Total gene counts in Table 1 use CLPP >= 0.01 or RCP >= 0.10. BPH/PCa supplementary tables dynamically select the other two traits and do not generate self-colocalization columns.
 9. Coordinates are retained for fastENLOC-only records in Table 1, preventing their loss during coordinate-based filtering. Display ranking uses the maximum single-method value after threshold normalization without changing inclusion thresholds.
-10. Threshold sensitivity is documented as CLPP relaxed to 0.05 and RCP tightened to 0.50, with both thresholds shown in the output directory.
+10. Threshold sensitivity used stricter thresholds, with CLPP tightened from ≥0.01 to ≥0.05 and RCP tightened from ≥0.10 to ≥0.50; both thresholds are shown in the output directory.
 11. Cross-tissue evidence in the scoring output is labeled `Non_Prostate`; colocalization and scDRS inputs are linked directly to the corresponding outputs.
 12. Quantitative-PSA LDSC/HDL output paths omit timestamps so that paths are reproducible.
 13. R scripts do not depend on personal absolute paths or the active RStudio document and end with `sessionInfo()`.
