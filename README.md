@@ -1,7 +1,6 @@
-# Integrating genetic regulation and single-cell expression with GWAS prioritizes effector genes and cell types underlying PSA elevation in benign prostatic hyperplasia and prostate cancer
+# Integrating genetic regulation and single-cell expression with GWAS delineates the shared genetic architecture of PSA elevation, benign prostatic hyperplasia and prostate cancer
 
 This repository contains the analysis code accompanying the manuscript.
-
 ## 1. Repository scope
 
 The analysis code is publicly available in this repository. The scripts have been deduplicated, renamed in English, sequentially numbered, reordered by dependencies, checked for input-output alignment, and statically validated.
